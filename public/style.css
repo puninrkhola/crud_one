@@ -1,0 +1,30 @@
+h1{
+    color: blue;
+    background-color: hotpink;
+    border-radius: 10px;
+    text-align: center;
+}
+
+body{
+    background-color: lightgrey;
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    padding: 20px;
+}
+
+.name{
+    color: green;
+    font-size: 20px;
+    margin: 10px;
+    padding: 10px;
+    border: 2px solid black;
+    font-style: italic;
+}
+
+.age{
+    color: red;
+    font-size: 18px;
+    margin: 10px;
+    padding: 10px;
+    border: 2px solid black;
+}
